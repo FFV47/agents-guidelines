@@ -1,7 +1,4 @@
 {
-  "env": {
-    "CLAUDE_CODE_SCROLL_SPEED": "0.5"
-  },
   "permissions": {
     "defaultMode": "auto",
     "deny": [
@@ -56,12 +53,7 @@
   "enableWorkflows": true,
   "enabledPlugins": {
     "security-guidance@claude-plugins-official": true,
-    "explanatory-output-style@claude-plugins-official": true,
-    "claude-md-management@claude-plugins-official": true,
-    "claude-code-setup@claude-plugins-official": true,
-    "claude-security@claude-plugins-official": true,
-    "mattpocock-skills@synced": false,
-    "cc-plugin-you-should-know@builtin": true
+    "claude-security@claude-plugins-official": true
   },
   "effortLevel": "high",
   "modelSettings": {
